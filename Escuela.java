@@ -1,6 +1,10 @@
-public class Escuela extends Alumnos{
+public class Escuela extends Alumnos{//herencia de alumnos
+    //variable
     protected  String alumno;
-
-    public void mostrarAlumno();
+    
+    @Override
+    public void mostrarAlumno(){
+        alumno.mostrarAlumno;
+    }
 
 }
